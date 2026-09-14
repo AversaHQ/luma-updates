@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/AversaHQ/luma-updates/releases/download/v1.0.0/app-release.apk",
-  "sha256": "3ac53061d1349dc2016bcc505d7805ad93d58a8ba1af8e7138ee80818be2bc85",
-  "releaseNotes": "Initial Luma IPTV release."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/AversaHQ/luma-updates/releases/download/v1.0.1/app-release.apk",
+  "sha256": "1b7bfb7b4c3f4237d5ce5cbf870ea58d097ae32ca439bf10618740a37de0b1e6",
+  "releaseNotes": "Update system test release."
 }
