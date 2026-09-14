@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/AversaHQ/luma-updates/releases/download/v1.0.1/app-release.apk",
-  "sha256": "dc6e20a8a1f384fb0e97f4f900b514c2d5464f919faf72669d94799fa37de9fb",
-  "releaseNotes": "Update system test release."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/AversaHQ/luma-updates/releases/download/v1.0.2/app-release.apk",
+  "sha256": "7916aa90804310f1e92f8bf9a2d582a384fe6fef930c35c29e6196ef51b3687d",
+  "releaseNotes": "Settings redesign and focus fixes, Live Sports navigation improvements, fullscreen player redesign, CC support, aspect ratio controls, fullscreen controls, and live stream quality/resolution/FPS information."
 }
