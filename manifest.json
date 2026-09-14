@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/AversaHQ/luma-updates/releases/download/v1.0.3/app-release.apk",
-  "sha256": "9601eeb68a567a44873b5f1faf6eb4cd2527c748d852891d27fa11657c8ed4b8",
-  "releaseNotes": "Fixes Live Sports preview playback continuing in the background after leaving Live Sports."
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/AversaHQ/luma-updates/releases/download/v1.0.4/app-release.apk",
+  "sha256": "305e0732ff37ee5703675021721bb2a40c1ae330d2bc3aa5737cd0a27025ceb7",
+  "releaseNotes": "Home and Live Sports improvements, Featured Sports shortcuts, updated navigation and focus behaviour, refreshed blue interface styling, and stability fixes."
 }
