@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/AversaHQ/luma-updates/releases/download/v1.0.4/app-release.apk",
-  "sha256": "305e0732ff37ee5703675021721bb2a40c1ae330d2bc3aa5737cd0a27025ceb7",
-  "releaseNotes": "Home and Live Sports improvements, Featured Sports shortcuts, updated navigation and focus behaviour, refreshed blue interface styling, and stability fixes."
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/AversaHQ/LumaGlass/releases/download/v1.0.6/LumaGlass.apk",
+  "sha256": "46d03deafda30183ba3412adcdd94f42fbd3debcb4970286e77d48f7c5cf0a63",
+  "releaseNotes": "LumaGlass 1.0.6 update."
 }
