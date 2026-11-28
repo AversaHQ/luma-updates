@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/AversaHQ/LumaGlass/releases/download/v1.0.7/app-release.apk",
-  "sha256": "3d53f05739763b9d736642f4c5f875faefea192619c1c2ae7d90ad1c837b31d3",
-  "releaseNotes": "Movies and Series overhaul, faster search, improved navigation and automatic playback recovery."
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/AversaHQ/LumaGlass/releases/download/v1.0.8/LumaGlass.apk",
+  "sha256": "84cb5c959d545c9400a34f5573700e4fb272b30617398e4b56c685563fccb973",
+  "releaseNotes": "Movies and Series video previews with sound and optional disable setting."
 }
